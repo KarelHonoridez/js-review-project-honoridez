@@ -1,2 +1,2 @@
-# Javascript Review Project by write_your_full_name
+# Javascript Review Project by Franzess Karel T. Honoridez
 This project is a review of JavaScript concepts, from beginner to advanced.
